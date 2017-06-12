@@ -2,6 +2,7 @@
 
 ## Table of Contents
 
+* WOD Generator
 * Numbers
 * Classic Algorithms
 * Graph
@@ -15,6 +16,9 @@
 * Databases
 * Graphics and Multimedia
 * Security
+
+## WOD Generator
+** Create an engine to randomly generates Crossfit Work of the day
 
 ## Numbers
 
