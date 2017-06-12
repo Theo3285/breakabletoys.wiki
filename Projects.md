@@ -1,6 +1,6 @@
 # Breakable toys
 
-# Table of Contents
+## Table of Contents
 
 * Numbers
 * Classic Algorithms
